@@ -1,0 +1,4 @@
+-- TEMPLATE: replace WEB_VM_IP and CHANGE_ME on the database server.
+CREATE USER 'invapp'@'WEB_VM_IP' IDENTIFIED BY 'CHANGE_ME';
+GRANT SELECT, INSERT, UPDATE, DELETE ON inventorydb.* TO 'invapp'@'WEB_VM_IP';
+FLUSH PRIVILEGES;
